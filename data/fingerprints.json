@@ -1,0 +1,212 @@
+[
+  {
+    "id": "fp_windows_chrome_1",
+    "platform": "Windows",
+    "browser": "Chrome",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "screen_resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "canvas_noise": 12345,
+    "webgl_vendor": "Google Inc. (Intel)",
+    "webgl_renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620, OpenGL 4.5)",
+    "timezone": "America/New_York",
+    "language": "en-US",
+    "hardware_concurrency": 8,
+    "device_memory": 8
+  },
+  {
+    "id": "fp_windows_chrome_2",
+    "platform": "Windows",
+    "browser": "Chrome",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "screen_resolution": {
+      "width": 1366,
+      "height": 768
+    },
+    "canvas_noise": 54321,
+    "webgl_vendor": "Google Inc. (NVIDIA)",
+    "webgl_renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1650, OpenGL 4.5)",
+    "timezone": "America/Los_Angeles",
+    "language": "en-US",
+    "hardware_concurrency": 4,
+    "device_memory": 16
+  },
+  {
+    "id": "fp_mac_chrome_1",
+    "platform": "MacIntel",
+    "browser": "Chrome",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "screen_resolution": {
+      "width": 1440,
+      "height": 900
+    },
+    "canvas_noise": 98765,
+    "webgl_vendor": "Intel Inc.",
+    "webgl_renderer": "Intel Iris Plus Graphics 640",
+    "timezone": "America/New_York",
+    "language": "en-US",
+    "hardware_concurrency": 4,
+    "device_memory": 8
+  },
+  {
+    "id": "fp_windows_edge_1",
+    "platform": "Windows",
+    "browser": "Edge",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "screen_resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "canvas_noise": 11111,
+    "webgl_vendor": "Google Inc. (AMD)",
+    "webgl_renderer": "ANGLE (AMD, AMD Radeon RX 580, OpenGL 4.5)",
+    "timezone": "America/Chicago",
+    "language": "en-US",
+    "hardware_concurrency": 8,
+    "device_memory": 16
+  },
+  {
+    "id": "fp_linux_chrome_1",
+    "platform": "Linux x86_64",
+    "browser": "Chrome",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "screen_resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "canvas_noise": 22222,
+    "webgl_vendor": "Intel Open Source Technology Center",
+    "webgl_renderer": "Mesa Intel(R) UHD Graphics 620 (KBL GT2)",
+    "timezone": "America/New_York",
+    "language": "en-US",
+    "hardware_concurrency": 8,
+    "device_memory": 8
+  },
+  {
+    "id": "fp_windows_chrome_4k",
+    "platform": "Windows",
+    "browser": "Chrome",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "viewport": {
+      "width": 3840,
+      "height": 2160
+    },
+    "screen_resolution": {
+      "width": 3840,
+      "height": 2160
+    },
+    "canvas_noise": 33333,
+    "webgl_vendor": "Google Inc. (NVIDIA)",
+    "webgl_renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080, OpenGL 4.5)",
+    "timezone": "America/Denver",
+    "language": "en-US",
+    "hardware_concurrency": 16,
+    "device_memory": 32
+  },
+  {
+    "id": "fp_mac_safari_1",
+    "platform": "MacIntel",
+    "browser": "Safari",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Safari/605.1.15",
+    "viewport": {
+      "width": 1680,
+      "height": 1050
+    },
+    "screen_resolution": {
+      "width": 1680,
+      "height": 1050
+    },
+    "canvas_noise": 44444,
+    "webgl_vendor": "Apple Inc.",
+    "webgl_renderer": "Apple M1",
+    "timezone": "America/Los_Angeles",
+    "language": "en-US",
+    "hardware_concurrency": 8,
+    "device_memory": 16
+  },
+  {
+    "id": "fp_windows_chrome_laptop",
+    "platform": "Windows",
+    "browser": "Chrome",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+    "viewport": {
+      "width": 1536,
+      "height": 864
+    },
+    "screen_resolution": {
+      "width": 1536,
+      "height": 864
+    },
+    "canvas_noise": 55555,
+    "webgl_vendor": "Google Inc. (Intel)",
+    "webgl_renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics, OpenGL 4.5)",
+    "timezone": "America/New_York",
+    "language": "en-US",
+    "hardware_concurrency": 8,
+    "device_memory": 8
+  },
+  {
+    "id": "fp_windows_firefox_1",
+    "platform": "Windows",
+    "browser": "Firefox",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "screen_resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "canvas_noise": 66666,
+    "webgl_vendor": "Intel",
+    "webgl_renderer": "Intel(R) UHD Graphics 620",
+    "timezone": "America/Chicago",
+    "language": "en-US",
+    "hardware_concurrency": 4,
+    "device_memory": 8
+  },
+  {
+    "id": "fp_windows_chrome_high_end",
+    "platform": "Windows",
+    "browser": "Chrome",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "viewport": {
+      "width": 2560,
+      "height": 1440
+    },
+    "screen_resolution": {
+      "width": 2560,
+      "height": 1440
+    },
+    "canvas_noise": 77777,
+    "webgl_vendor": "Google Inc. (NVIDIA)",
+    "webgl_renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4090, OpenGL 4.5)",
+    "timezone": "America/Phoenix",
+    "language": "en-US",
+    "hardware_concurrency": 24,
+    "device_memory": 64
+  }
+]

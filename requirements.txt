@@ -1,0 +1,21 @@
+# Gmail Research Bot - Requirements
+# Python 3.9+
+
+# Core dependencies
+playwright==1.40.0
+playwright-stealth==1.0.6
+
+# HTTP & Networking
+requests==2.31.0
+urllib3==2.1.0
+
+# Utilities
+python-dotenv==1.0.0
+
+# Optional: Advanced fingerprinting
+# pycurl==7.45.2  # Uncomment if needed for advanced proxy handling (requires libcurl)
+
+# Development dependencies (optional)
+# pytest==7.4.3
+# black==23.12.1
+# flake8==7.0.0
